@@ -14,8 +14,8 @@ class NaiveJacobiSolver
 public:
 	NaiveJacobiSolver(std::vector<std::vector<double>>&, double=DEFAULT_PRECISION);
 
-	double** solve();
-	std::string toString(std::string=", ") const;
+	std::vector<double> solve();
+	std::string toString(const std::string=", ") const;
 };
 
 #endif // NAIVE_JACOBI_SOLVER_H
