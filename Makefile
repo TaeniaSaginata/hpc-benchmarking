@@ -11,7 +11,7 @@ PRJ_ROOT := $(dirname $(realpath $(firstword $(MAKEFILE_LIST))))
 PRJ_ROOT := $(or $(PRJ_ROOT),.)
 
 help:
-	@echo "Jacobi Solver"
+	@echo "hpc-benchmarking"
 
 build:
 	mkdir -p $(PRJ_ROOT)/build/solvers

@@ -1,4 +1,4 @@
-# Jacobi Solver
+# hpc-benchmarking
 
 This project is a first attempt to use StarPU and OpenMP to run benchmark tests on heterogenous parallel systems.
 
@@ -11,9 +11,13 @@ This project is a first attempt to use StarPU and OpenMP to run benchmark tests 
 make all
 ```
 
-Will create the program in build/.
+Will create the executable program in build/.
 
-## NaiveJacobiSolver.h
+## Benchmarks 
+
+### Jacobi Solver 
+
+#### NaiveJacobiSolver.h
 
 Solves a square matrix through basic Jacobi Iteration.
 
