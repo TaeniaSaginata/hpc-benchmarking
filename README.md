@@ -11,7 +11,13 @@ This project is a first attempt to use StarPU and OpenMP to run benchmark tests 
 make all
 ```
 
-Will create the executable program in build/.
+Will create the program here `<project-root>/build/solver`.
+
+```(shell)
+make install
+```
+
+Adds exeuction permission.
 
 ## Benchmarks 
 

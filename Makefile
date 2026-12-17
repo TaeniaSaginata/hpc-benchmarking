@@ -2,7 +2,7 @@ SHELL=/bin/sh
 
 .PHONY: help build install clean compileflags
 
-all: clean compileflags build install
+all: clean compileflags build
 
 TARGET := solver
 CXXFLAGS := -std=c++23 -Wall -Wextra -Idir
@@ -37,6 +37,7 @@ install:
 clean:
 	rm -rf $(PRJ_ROOT)/build
 
+# needed to configure vim lsp
 compileflags:
 	@rm -f $(PRJ_ROOT)/compile_flags.txt
 	@printf "%s\n" $(CXXFLAGS) > $(PRJ_ROOT)/compile_flags.txt
