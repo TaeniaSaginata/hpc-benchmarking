@@ -16,8 +16,6 @@ help:
 build:
 	mkdir -p $(PRJ_ROOT)/build/solvers
 
-	cp -r $(PRJ_ROOT)/solvers/*.h $(PRJ_ROOT)/build/solvers/
-
 	$(CXX) $(CXXFLAGS) \
 		-c $(PRJ_ROOT)/solvers/NaiveJacobiSolver.cpp \
 		-o $(PRJ_ROOT)/build/solvers/NaiveJacobiSolver.o
